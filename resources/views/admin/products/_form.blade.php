@@ -1,4 +1,4 @@
-﻿<label>Kategori
+<label>Kategori
 <select name="category_id" required>
 <option value="">Pilih</option>
 @foreach($categories as $category)
