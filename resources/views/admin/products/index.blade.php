@@ -1,4 +1,4 @@
-﻿@extends('layouts.admin')
+@extends('layouts.admin')
 @section('title','Produk')
 @section('content')
 <div class="row" style="justify-content:space-between">

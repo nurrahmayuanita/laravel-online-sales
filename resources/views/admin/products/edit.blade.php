@@ -1,4 +1,4 @@
-﻿@extends('layouts.admin')
+@extends('layouts.admin')
 @section('title','Edit Produk')
 @section('content')
 <h1>Edit Produk</h1>
